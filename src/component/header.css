@@ -1,0 +1,30 @@
+:root {
+  --bg: #0b1f3b;     /* dark blue */
+  --border: #13335f; /* slightly lighter blue */
+  --text: #ffffff;   /* white text on dark bg */
+  --muted: #d1d5db;  /* gray-300 for subtle links */
+  --hover-bg: rgba(255, 255, 255, 0.1); /* soft highlight */
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar {
+  background: var(--bg) !important;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  color: var(--text) !important;
+}
+
+.nav-link { color: var(--muted) !important; }
+.nav-link:hover,
+.nav-link:focus { color: var(--text) !important; }
+
+@media (max-width: 640px) {
+  .navbar-brand span { display: none; }
+}

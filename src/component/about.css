@@ -1,0 +1,280 @@
+.about-page {
+  background: #ffffff;
+}
+
+/* Hero Section */
+.about-hero {
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 3rem 1rem 4rem;
+  margin-bottom: 3rem;
+}
+
+.about-hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.about-hero-subtitle {
+  font-size: 1.25rem;
+  opacity: 0.95;
+  margin: 0;
+}
+
+/* Mission Card */
+.mission-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.mission-card .card-body {
+  padding: 2rem;
+}
+
+.mission-card p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+/* Values Section */
+.values-section {
+  background: #f9fafb;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+.value-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: #ffffff;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.value-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.value-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.value-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Achievements Section */
+.achievements-section {
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  color: #ffffff;
+}
+
+.achievement-card {
+  padding: 2rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 767px) {
+  .about-hero {
+    padding: 2rem 1rem 2.5rem;
+  }
+  
+  .about-hero-title {
+    font-size: 1.75rem;
+  }
+  
+  .about-hero-subtitle {
+    font-size: 1.05rem;
+  }
+  
+  .mission-card .card-body {
+    padding: 1.25rem;
+  }
+  
+  .mission-card p {
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .value-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .value-icon {
+    font-size: 2.5rem;
+  }
+  
+  .achievement-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .py-5 {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+}
+
+.achievement-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.achievement-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.achievement-label {
+  font-size: 0.95rem;
+  opacity: 0.95;
+  line-height: 1.4;
+}
+
+/* Team Section */
+.team-section {
+  background: #f9fafb;
+}
+
+.team-section .h3 {
+  color: #0f172a;
+}
+
+.team-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.team-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  border-radius: 1rem;
+  padding: 3rem 1rem;
+}
+
+/* CTA Section */
+.cta-section {
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.cta-section .h3 {
+  color: #0f172a;
+}
+
+.cta-section .text-secondary {
+  font-size: 1.1rem;
+}
+
+.cta-section .btn-primary {
+  background-color: #1e3a8a;
+  border-color: #1e3a8a;
+  padding: 0.75rem 2.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.cta-section .btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .about-hero-title {
+    font-size: 2rem;
+  }
+
+  .about-hero-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .value-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .achievement-number {
+    font-size: 2rem;
+  }
+
+  .achievement-label {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-hero {
+    padding: 2rem 1rem 2.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .about-hero-title {
+    font-size: 1.5rem;
+  }
+
+  .about-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .mission-card .card-body {
+    padding: 1.5rem;
+  }
+
+  .mission-card p {
+    font-size: 1rem;
+  }
+
+  .value-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .value-icon {
+    font-size: 2.5rem;
+  }
+
+  .achievement-card {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .team-section .row {
+    flex-direction: column-reverse;
+  }
+
+  .team-image {
+    padding: 2rem 1rem;
+  }
+}

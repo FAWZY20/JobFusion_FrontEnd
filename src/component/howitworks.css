@@ -1,0 +1,315 @@
+.howitworks-page {
+  background: #ffffff;
+}
+
+/* Hero */
+.howitworks-hero {
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 3rem 1rem 4rem;
+  margin-bottom: 3rem;
+}
+
+.howitworks-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.howitworks-subtitle {
+  font-size: 1.25rem;
+  opacity: 0.95;
+  margin: 0;
+}
+
+/* Steps Section */
+.steps-section {
+  background: #f9fafb;
+}
+
+.step-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  height: 100%;
+}
+
+.step-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+  border-color: #1e3a8a;
+}
+
+.step-number {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  color: #ffffff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.step-icon {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+.step-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.step-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Process Flow */
+.process-flow {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #0b1f3b15 0%, #1e3a8a15 100%);
+  border-radius: 1rem;
+}
+
+.flow-item {
+  background: linear-gradient(135deg, #0b1f3b 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.flow-arrow {
+  font-size: 1.5rem;
+  color: #1e3a8a;
+}
+
+@media (max-width: 767px) {
+  .howitworks-hero {
+    padding: 2rem 1rem 2.5rem;
+  }
+  
+  .howitworks-title {
+    font-size: 1.75rem;
+  }
+  
+  .howitworks-subtitle {
+    font-size: 1.05rem;
+  }
+  
+  .step-card {
+    padding: 2rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .step-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+  
+  .step-icon {
+    font-size: 2rem;
+  }
+  
+  .step-title {
+    font-size: 1rem;
+  }
+  
+  .process-flow {
+    padding: 1.25rem;
+  }
+  
+  .flow-item {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .py-5 {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+}
+
+.flow-arrow-hidden {
+  font-size: 1.5rem;
+  color: #1e3a8a;
+  font-weight: bold;
+  margin: 0 1rem;
+}
+
+/* Features Section */
+.features-section {
+  background: #ffffff;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.feature-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+  border-color: #1e3a8a;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.feature-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FAQ Section */
+.faq-section {
+  background: #f9fafb;
+}
+
+.accordion-button {
+  font-weight: 600;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f0f4f8;
+  color: #0b1f3b;
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 0.25rem rgba(30, 58, 138, 0.25);
+}
+
+.accordion-body {
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.accordion-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+/* CTA Section */
+.cta-section-hw {
+  background: linear-gradient(135deg, rgba(11, 31, 59, 0.05) 0%, rgba(30, 58, 138, 0.05) 100%);
+  border-top: 1px solid #e5e7eb;
+}
+
+.cta-section-hw .h3 {
+  color: #0f172a;
+}
+
+.cta-section-hw .btn-primary {
+  background-color: #1e3a8a;
+  border-color: #1e3a8a;
+  padding: 0.75rem 2.5rem;
+  font-weight: 600;
+}
+
+.cta-section-hw .btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .howitworks-title {
+    font-size: 2rem;
+  }
+
+  .howitworks-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .step-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .howitworks-hero {
+    padding: 2rem 1rem 2.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .howitworks-title {
+    font-size: 1.5rem;
+  }
+
+  .howitworks-subtitle {
+    font-size: 1rem;
+  }
+
+  .step-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .step-card:first-child .step-number {
+    top: -10px;
+  }
+
+  .feature-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .accordion-button {
+    font-size: 0.95rem;
+    padding: 1rem;
+  }
+}
